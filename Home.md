@@ -1,0 +1,1 @@
+We can use this wiki to organize all the planning and ideas we have for moving forward. 
