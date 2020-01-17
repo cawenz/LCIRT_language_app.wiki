@@ -4,7 +4,7 @@ I don't know enough about databases to understand all of this, but the [section 
 
 ## Firebase Documentation 
 
-[Get started guide for Android](https://firebase.google.com/docs/database/android/start)from the Firebase documentation.
+[Get started guide for Android](https://firebase.google.com/docs/database/android/start) from the Firebase documentation.
 
 ## React Native Firebase
 
