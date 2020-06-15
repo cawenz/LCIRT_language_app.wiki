@@ -19,7 +19,7 @@ I don't know how much you remember about the app, but the basics are:
 * Cards can have multiple tags
 
 Here is a very crude drawing of the data we want to store and access: 
-
+![Data structure of app](https://github.com/cawenz/LCIRT_language_app/blob/master/DataDrawing.JPG)
 ### Some basics that can be sorted out based on what we want the app to be able to do: 
 1. App will need to be able to access the phone's camera to take a picture or video
 2. App will need to be able to add photo/video files stored locally
