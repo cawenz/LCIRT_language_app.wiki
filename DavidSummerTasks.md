@@ -20,13 +20,14 @@ I don't know how much you remember about the app, but the basics are:
 
 Here is a very crude drawing of the data we want to store and access: 
 
-### So there are some basics that can be sorted out based on what we want the app to be able to do: 
+### Some basics that can be sorted out based on what we want the app to be able to do: 
 1. App will need to be able to access the phone's camera to take a picture or video
 2. App will need to be able to add photo/video files stored locally
-3. Not necessary, but eventually: it would be super cool to be able to do an image search straight from the app
+
+To my knowledge, there is standard code out there for building in this functionality -- I may have some bookmarks, or starred projects in GitHub (I'll take a look). 
 
 #### Database
-We have gone back and forth about what kind of database to use for this app. It is important that users be able to store all of their data locally (because the app may be used in a place without reliable network access). Firebase seems like a decent option because it's a one-stop shop for authentication, local storage and cloud storage. BUT, this is REALLY not my area at all. Again I am open to anything that you think will work best. Here are some eventual goals of the app that may help guide the choice/build of a database:
+We have gone back and forth about what kind of database to use for this app. It is important that users be able to store all of their data locally (because the app may be used in a place without reliable network access). [Firebase](https://firebase.google.com/docs/android/setup/?gclid=EAIaIQobChMImNDw782E6gIVFopaBR3Frwm7EAAYASAAEgLvCPD_BwE) seems like a decent option because it's a one-stop shop for authentication, local storage and cloud storage. BUT, this is REALLY not my area at all. [This article](https://www.simform.com/react-native-database-selection-guide/) lays out a bunch of options for React Native databases. Again I am open to anything that you think will work best. Here are some eventual goals of the app that may help guide the choice/build of a database:
 * It would be nice if users could share their cards. 
     * Similarly, it would be cool if teachers could eventually share a list of "cards" that could be added to a student's data. So, teacher sends a list with only the card "title" (i.e. the word in text, like "apple") probably with a "tag" or some top-level structure tying them together. Then the user would fill in the other elements (pictures, gif, video, text). 
 * As I mentioned above: we can't rely solely on cloud storage, but having the option to store/backup local data on the cloud would be good. 
